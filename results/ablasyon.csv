@@ -1,0 +1,6 @@
+Yapılandırma,precision,recall,f1,iou
+Tam model,0.7025,0.7752,0.7136,0.3158
+CLAHE yok,0.5490,0.8426,0.6099,0.2483
+Gürültü giderme yok,0.6344,0.5159,0.5360,0.2565
+Histerezis yerine tek Otsu eşiği,0.4284,0.8805,0.5306,0.2079
+Son işleme (morfoloji+filtre) yok,0.4169,0.8539,0.5104,0.2017

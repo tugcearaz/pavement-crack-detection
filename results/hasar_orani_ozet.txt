@@ -1,0 +1,23 @@
+Izgara hasar orani MAE (yuzde puan): 5.161
+Izgara hasar orani Pearson r: 0.442
+Catlak uzunlugu ort. bagil hata (%): 27.39
+Catlak uzunlugu Pearson r: 0.303
+Seviye uyumu (tahmin=GT) %: 51.3
+Tip uyumu (tahmin=GT) %: 89.7
+Seviye karisiklik matrisi (satir=GT, sutun=tahmin):
+Seviye     Ağır  Hafif  Orta
+GT_Seviye                   
+Ağır          0      1     4
+Hafif         0     15    22
+Orta          1     10    25
+Seviye dagilimi:
+Seviye
+Orta     51
+Hafif    26
+Ağır      1
+Tip dagilimi:
+Tip
+Yatay (enine)     69
+Çapraz             5
+Çok yönlü          3
+Dikey (boyuna)     1

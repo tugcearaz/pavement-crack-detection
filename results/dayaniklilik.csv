@@ -1,0 +1,41 @@
+Bozulma,Seviye,Yöntem,F1
+Gauss gürültüsü (σ),0.0000,Otsu Eşikleme,0.1757
+Gauss gürültüsü (σ),0.0000,Adaptif Eşikleme,0.6871
+Gauss gürültüsü (σ),0.0000,Canny Kenar,0.4937
+Gauss gürültüsü (σ),0.0000,Sato Sırt Filtresi,0.7906
+Gauss gürültüsü (σ),0.0000,Black-hat + Histerezis (Önerilen),0.7435
+Gauss gürültüsü (σ),10.0000,Otsu Eşikleme,0.1808
+Gauss gürültüsü (σ),10.0000,Adaptif Eşikleme,0.6730
+Gauss gürültüsü (σ),10.0000,Canny Kenar,0.4811
+Gauss gürültüsü (σ),10.0000,Sato Sırt Filtresi,0.7663
+Gauss gürültüsü (σ),10.0000,Black-hat + Histerezis (Önerilen),0.7358
+Gauss gürültüsü (σ),20.0000,Otsu Eşikleme,0.1707
+Gauss gürültüsü (σ),20.0000,Adaptif Eşikleme,0.6319
+Gauss gürültüsü (σ),20.0000,Canny Kenar,0.4416
+Gauss gürültüsü (σ),20.0000,Sato Sırt Filtresi,0.7267
+Gauss gürültüsü (σ),20.0000,Black-hat + Histerezis (Önerilen),0.7096
+Gauss gürültüsü (σ),30.0000,Otsu Eşikleme,0.1621
+Gauss gürültüsü (σ),30.0000,Adaptif Eşikleme,0.5581
+Gauss gürültüsü (σ),30.0000,Canny Kenar,0.3309
+Gauss gürültüsü (σ),30.0000,Sato Sırt Filtresi,0.7059
+Gauss gürültüsü (σ),30.0000,Black-hat + Histerezis (Önerilen),0.6676
+Gölge gradyanı (güç),0.0000,Otsu Eşikleme,0.1757
+Gölge gradyanı (güç),0.0000,Adaptif Eşikleme,0.6871
+Gölge gradyanı (güç),0.0000,Canny Kenar,0.4937
+Gölge gradyanı (güç),0.0000,Sato Sırt Filtresi,0.7906
+Gölge gradyanı (güç),0.0000,Black-hat + Histerezis (Önerilen),0.7435
+Gölge gradyanı (güç),0.3000,Otsu Eşikleme,0.1250
+Gölge gradyanı (güç),0.3000,Adaptif Eşikleme,0.7091
+Gölge gradyanı (güç),0.3000,Canny Kenar,0.4909
+Gölge gradyanı (güç),0.3000,Sato Sırt Filtresi,0.7584
+Gölge gradyanı (güç),0.3000,Black-hat + Histerezis (Önerilen),0.7040
+Gölge gradyanı (güç),0.5000,Otsu Eşikleme,0.1049
+Gölge gradyanı (güç),0.5000,Adaptif Eşikleme,0.6965
+Gölge gradyanı (güç),0.5000,Canny Kenar,0.4453
+Gölge gradyanı (güç),0.5000,Sato Sırt Filtresi,0.7124
+Gölge gradyanı (güç),0.5000,Black-hat + Histerezis (Önerilen),0.6950
+Gölge gradyanı (güç),0.7000,Otsu Eşikleme,0.0922
+Gölge gradyanı (güç),0.7000,Adaptif Eşikleme,0.6573
+Gölge gradyanı (güç),0.7000,Canny Kenar,0.3660
+Gölge gradyanı (güç),0.7000,Sato Sırt Filtresi,0.6452
+Gölge gradyanı (güç),0.7000,Black-hat + Histerezis (Önerilen),0.6450

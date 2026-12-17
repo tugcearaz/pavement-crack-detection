@@ -1,0 +1,6 @@
+Yöntem,precision,recall,f1,iou,ms
+Otsu Eşikleme,0.0946,0.9565,0.1618,0.0430,16.9582
+Adaptif Eşikleme,0.6526,0.7807,0.6775,0.2992,29.6187
+Canny Kenar,0.5240,0.5389,0.4807,0.1195,9.9111
+Sato Sırt Filtresi,0.6965,0.8449,0.7484,0.3475,161.1187
+Black-hat + Histerezis (Önerilen),0.7025,0.7752,0.7136,0.3158,20.7962
